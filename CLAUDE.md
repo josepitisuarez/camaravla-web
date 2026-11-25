@@ -221,15 +221,15 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
 
 ## Estado actual / pendientes
 - **25/11/2026 (tarde): página Empleo reescrita para el Servicio de
-  Intermediación Laboral, commiteada en local y SIN PUBLICAR.** Ya no lista
+  Intermediación Laboral, PUBLICADA** (Pity: "ok para publicar todo"), después
+  de desplegar el sistema con la migración 023. Ya no lista
   ofertas ni usa `assets/js/empleo.js` (borrado): explica el servicio de la
   Unidad de Empleo y lleva a `socios.camaravla.org.ar/empleo/inscripcion`
   (quien busca trabajo, sin usuario) y a `/empleo/registro` y `/empleo/entrar`
-  (empleadores, socios o no). ⬜ **Publicar recién después de desplegar el
-  sistema con la migración 023**, con OK de Pity: antes, esos enlaces dan
-  "no encontrado" porque en producción sigue la bolsa anterior.
+  (empleadores, socios o no). Lleva la dirección de la Unidad de Empleo de
+  la Municipalidad: Topa Topa y Las Retamas, 1.er piso, Barrio El Cruce.
 - **25/11/2026 (tarde): "Financiación y beneficios" con Emplea Neuquén
-  destacado, commiteado en local y SIN PUBLICAR.** Pity: "modificaría la
+  destacado, PUBLICADO.** Pity: "modificaría la
   solapa Financiación y pondría Financiación y beneficios y ahí agregaría
   Emplea Neuquén resaltado". La dirección sigue siendo `/financiacion`. Bloque
   oscuro `#emplea-neuquen` arriba de las fuentes de crédito: qué es, cómo es
@@ -242,7 +242,7 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   fuente oficial; la presentación que aportó Pity los da (un Salario Mínimo
   por trabajador de jornada completa), pero no dice quién la hizo. Tampoco se
   menciona el adicional para localidades de hasta 5.000 habitantes: falta
-  confirmar con el censo si la Villa entra. ⬜ Publicar con OK de Pity.
+  confirmar con el censo si la Villa entra.
 - **19/11/2026 (tarde): página Empleo, PUBLICADA** (Pity: "perfecto
   publicalo"), después de desplegar el sistema con la migración 022.
   `empleo.html` (Bolsa de trabajo) con dos entradas, "Busco trabajo" y "Busco
