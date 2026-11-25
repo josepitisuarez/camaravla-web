@@ -220,6 +220,14 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **25/11/2026 (tarde): página Empleo reescrita para el Servicio de
+  Intermediación Laboral, commiteada en local y SIN PUBLICAR.** Ya no lista
+  ofertas ni usa `assets/js/empleo.js` (borrado): explica el servicio de la
+  Unidad de Empleo y lleva a `socios.camaravla.org.ar/empleo/inscripcion`
+  (quien busca trabajo, sin usuario) y a `/empleo/registro` y `/empleo/entrar`
+  (empleadores, socios o no). ⬜ **Publicar recién después de desplegar el
+  sistema con la migración 023**, con OK de Pity: antes, esos enlaces dan
+  "no encontrado" porque en producción sigue la bolsa anterior.
 - **25/11/2026 (tarde): "Financiación y beneficios" con Emplea Neuquén
   destacado, commiteado en local y SIN PUBLICAR.** Pity: "modificaría la
   solapa Financiación y pondría Financiación y beneficios y ahí agregaría
