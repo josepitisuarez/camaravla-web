@@ -11,7 +11,7 @@
     ["institucional", "Institucional", "institucional"],
     ["capacitaciones", "Capacitaciones", "capacitaciones"],
     ["empleo", "Empleo", "empleo"],
-    ["financiacion", "Financiación", "financiacion"],
+    ["financiacion", "Financiación y beneficios", "financiacion"],
     ["noticias", "Noticias", "noticias"],
     ["contacto", "Contacto", "contacto"],
   ];

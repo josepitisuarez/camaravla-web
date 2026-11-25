@@ -88,7 +88,7 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   FOGANEU (se cubren con la tarjeta de SGR), CNV pymes, líneas nacionales de
   turismo (las que aparecen son de 2021-2023).
 - **`estilos.css` y `sitio.js` llevan versión en su dirección (`?v=AAAAMMDD`) en todas las páginas** (19/11/2026). El navegador guarda el CSS y el JS un día (`_headers`), así que sin versión quien ya visitó el sitio sigue viendo el menú y los estilos viejos: pasó al sumar Empleo, que no aparecía en el menú. **Cada vez que cambie uno de los dos: `node scripts/version-recursos.mjs`** (pone la fecha de hoy en las páginas y en la plantilla de `generar-noticias.mjs`) y commitear todo junto. Los demás scripts (`capacitaciones.js`, `empleo.js`) se versionan a mano en la página que los usa.
-- **Desde el 19/11/2026 el menú tiene siete ítems (se sumó Empleo) y se pliega por debajo de 1160 px**; la nota que sigue es la historia del corte anterior.
+- **Desde el 25/11/2026 la pestaña se llama "Financiación y beneficios" y el menú se pliega por debajo de 1232 px.** Con ese nombre el menú ya no entraba en los 1120 px del contenido, así que la fila de la cabecera es más ancha que el resto (`.cabecera__fila`, hasta 1200 px) y los ítems tienen un poco menos de relleno. Si se suma otro ítem o se alarga un nombre, medir de nuevo. Antes, el 19/11, con siete ítems se plegaba a 1160 px; la nota que sigue es la historia del corte anterior.
 - **El menú se pliega en "Menú" por debajo de 1040 px** (05/11/2026): con seis
   secciones y dos botones necesita unos 1030 px; antes el corte era 640 px y
   entre medio el logo se aplastaba. Si se suma otra sección, medir de nuevo
@@ -220,6 +220,21 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **25/11/2026 (tarde): "Financiación y beneficios" con Emplea Neuquén
+  destacado, commiteado en local y SIN PUBLICAR.** Pity: "modificaría la
+  solapa Financiación y pondría Financiación y beneficios y ahí agregaría
+  Emplea Neuquén resaltado". La dirección sigue siendo `/financiacion`. Bloque
+  oscuro `#emplea-neuquen` arriba de las fuentes de crédito: qué es, cómo es
+  el beneficio, qué se pide, quién queda afuera, el portal oficial
+  (`mintrabajoydh.neuquen.gob.ar/empleaneuquen`) y el mail de la Unidad de
+  Empleo. **Todo lo que afirma sale del texto de la Ley provincial 3499** (PDF
+  aportado por Pity: sancionada el 24/04/2025, promulgada por Decreto
+  544/2025). **No se publican montos**: los fija la reglamentación, que sería
+  el Decreto 1117/2026 según una fuente web no validada y no se pudo leer en
+  fuente oficial; la presentación que aportó Pity los da (un Salario Mínimo
+  por trabajador de jornada completa), pero no dice quién la hizo. Tampoco se
+  menciona el adicional para localidades de hasta 5.000 habitantes: falta
+  confirmar con el censo si la Villa entra. ⬜ Publicar con OK de Pity.
 - **19/11/2026 (tarde): página Empleo, PUBLICADA** (Pity: "perfecto
   publicalo"), después de desplegar el sistema con la migración 022.
   `empleo.html` (Bolsa de trabajo) con dos entradas, "Busco trabajo" y "Busco
