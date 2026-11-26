@@ -220,6 +220,18 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **26/11/2026 (tarde): el bloque de Emplea Neuquén muestra el flyer de la
+  Oficina tal cual, PUBLICADO** (Pity: "¿podemos usar el flyer que mandaron
+  ellos en lugar de la info que pusimos nosotros? o sea que aparezca
+  directamente"). El archivo es un Word y en la PC no hay Word para pasarlo a
+  imagen, así que se armó en HTML (`<article class="flyer">`, estilos
+  `.flyer*` al final de `estilos.css`) con **su texto literal, sus dos logos
+  (`assets/img/emplea/`) y sus colores**, no los de la Cámara. Se quitó lo
+  que la Cámara había agregado desde la ley (tope de 12 meses, uso contra
+  Ingresos Brutos, exclusión del Régimen Simplificado, licitaciones, crédito
+  por capacitación). Si la Oficina manda una versión nueva, se cambia el
+  texto del `<article>`; no se redacta por cuenta propia. Lo que dice la
+  entrada de abajo sobre "sus datos pasaron al bloque" quedó superado.
 - **26/11/2026: resumen del crédito fiscal de Emplea Neuquén, PUBLICADO** (Pity:
   "subí ese flyer"). La Oficina de Empleo mandó un resumen de difusión
   (`DIFUSION Resumen_Credito_Fiscal_Emplea_Neuquen.docx`). Sus datos pasaron
