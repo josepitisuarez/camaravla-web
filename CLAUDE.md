@@ -220,6 +220,19 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **26/11/2026: resumen del crédito fiscal de Emplea Neuquén, PUBLICADO** (Pity:
+  "subí ese flyer"). La Oficina de Empleo mandó un resumen de difusión
+  (`DIFUSION Resumen_Credito_Fiscal_Emplea_Neuquen.docx`). Sus datos pasaron
+  al bloque `#emplea-neuquen` de Financiación y beneficios: un Salario Mínimo,
+  Vital y Móvil por mes por persona contratada en jornada completa, 50 % por
+  media jornada, los cuatro adicionales y los requisitos. El archivo original
+  se descarga desde `assets/docs/credito-fiscal-emplea-neuquen-resumen.docx`.
+  Con esto los montos tienen fuente: el resumen de la Oficina, no la
+  reglamentación, que sigue sin leerse en fuente oficial. **A pedido de la
+  Oficina, en todo el sitio dice "Oficina de Empleo" y ya no "Unidad".**
+  También a su pedido, Empleo dice que para pedir el turno el DNI tiene que
+  tener domicilio en la Villa y que si no, primero hay que hacer el cambio
+  (antes decía que en la Oficina explicaban cómo regularizarlo).
 - **25/11/2026 (tarde): página Empleo reescrita para el Servicio de
   Intermediación Laboral, PUBLICADA** (Pity: "ok para publicar todo"), después
   de desplegar el sistema con la migración 023. Ya no lista
