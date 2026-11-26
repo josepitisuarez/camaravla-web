@@ -226,7 +226,10 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   al bloque `#emplea-neuquen` de Financiación y beneficios: un Salario Mínimo,
   Vital y Móvil por mes por persona contratada en jornada completa, 50 % por
   media jornada, los cuatro adicionales y los requisitos. El archivo original
-  se descarga desde `assets/docs/credito-fiscal-emplea-neuquen-resumen.docx`.
+  se descarga desde `assets/archivos/credito-fiscal-emplea-neuquen-resumen.docx`.
+  **Los archivos para descargar van en `assets/archivos/`, nunca en una
+  carpeta llamada `docs`**: `.assetsignore` excluye cualquier carpeta con
+  ese nombre y el archivo da 404 (pasó al publicarlo).
   Con esto los montos tienen fuente: el resumen de la Oficina, no la
   reglamentación, que sigue sin leerse en fuente oficial. **A pedido de la
   Oficina, en todo el sitio dice "Oficina de Empleo" y ya no "Unidad".**
