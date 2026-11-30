@@ -220,6 +220,16 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **30/11/2026: el taller de Giovanon (26/11) pasa a "realizadas", PUBLICADO**
+  (Pity: "ya la hicimos y sigue figurando en la página; ya la marqué como
+  realizada en el sistema"). Criterio del 17/11: salió el globo del inicio
+  (queda solo Financiación y beneficios); Capacitaciones vuelve al aviso de
+  que no hay próximas con fecha y el taller encabeza "Lo que ya hicimos", con
+  enlace a su programa; la página propia quedó en pasado, sin formulario, sin
+  el bono contribución ni su link de MercadoPago y sin `capacitaciones.js`
+  (el archivo sigue en el repo para la próxima). Con esto se cierra el
+  pendiente "cuando pase, moverla" de la entrada del 19/11.
+  `publicas.json` del sistema ya devolvía la lista vacía.
 - **26/11/2026 (tarde): el bloque de Emplea Neuquén muestra el flyer de la
   Oficina tal cual, PUBLICADO** (Pity: "¿podemos usar el flyer que mandaron
   ellos en lugar de la info que pusimos nosotros? o sea que aparezca
