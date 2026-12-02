@@ -220,6 +220,15 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **02/12/2026 (tarde): tarjeta resaltada de la tasa en la portada,
+  PUBLICADA.** Pity preguntó dónde estaba la página en el menú (no estaba) y
+  pidió: "ponela accesible en la página principal, como una tarjeta resaltada
+  arriba de 'dónde buscar crédito'". En `index.html`, la columna derecha de la
+  portada vuelve a ser dos tarjetas apiladas: arriba la de la tasa
+  (`.tarjeta-marca--destacada`, bordó con botón blanco "Sumá tu adhesión →"
+  hacia `tasa`) y abajo la de Financiación y beneficios. **No está en el
+  menú.** Cuando termine la campaña: quitar esa tarjeta y dejar sola la de
+  Financiación. Versión de estilos `20261202b`.
 - **02/12/2026 (tarde): `/tasa` SIN MONTOS, PUBLICADO.** Pity: "sacá lo que
   se refiera a montos porque nos van a pegar con eso". Salieron la sección
   "Cuánto pagaría tu local por mes" entera (la tabla, "el punto a $28" y el

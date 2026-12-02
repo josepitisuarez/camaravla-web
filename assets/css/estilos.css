@@ -351,3 +351,13 @@ section[id], [id^="bio-"], #inscripcion, #datos-practicos, #liderar-mejor { scro
   .escala td:last-child { border-bottom: 0 !important; }
   .formulario input[type="text"], .formulario select, .formulario textarea { font-size: 16px; }
 }
+
+/* ---------- tarjeta resaltada de la portada (campaña en curso; 02/12/2026) ----------
+   Misma tarjeta de marca, en el bordó de la Cámara y con botón claro, para que se
+   distinga de la tarjeta oscura que tiene debajo. */
+.tarjeta-marca--destacada { background: var(--rojo); }
+.tarjeta-marca--destacada .antetitulo { color: #f6d5d7; }
+.tarjeta-marca--destacada h3 { font-size: 1.5rem; }
+.tarjeta-marca--destacada p { color: #f8e6e7; font-size: 1.05rem; }
+.tarjeta-marca--destacada .boton { margin-top: 18px; background: #fff; border-color: #fff; color: var(--rojo-oscuro) !important; }
+.tarjeta-marca--destacada .boton:hover { background: var(--fondo); border-color: var(--fondo); }
