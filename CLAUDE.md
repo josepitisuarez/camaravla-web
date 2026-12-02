@@ -220,8 +220,10 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
-- **02/12/2026: página de adhesión `/tasa` ("Que la tasa sea una tasa"), EN
-  LOCAL, SIN PUBLICAR.** Pedido de Pity: juntar adhesiones de comerciantes a la
+- **02/12/2026: página de adhesión `/tasa` ("Que la tasa sea una tasa"),
+  PUBLICADA a las 12:40** (Pity: "desplegá y publicá"), después de desplegar
+  el sistema. Comprobada en la web real: carga los rubros del sistema, con el
+  contador y la nota ocultos. Pedido de Pity: juntar adhesiones de comerciantes a la
   propuesta de reforma de la Tasa por Inspección de Seguridad e Higiene que la
   Cámara presenta al Concejo Deliberante. `tasa.html` con los textos y la
   escala que dio Pity, tal cual (las cifras son suyas: no están cotejadas con
