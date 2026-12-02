@@ -220,6 +220,16 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **02/12/2026 (tarde): `/tasa` SIN MONTOS, PUBLICADO.** Pity: "sacá lo que
+  se refiera a montos porque nos van a pegar con eso". Salieron la sección
+  "Cuánto pagaría tu local por mes" entera (la tabla, "el punto a $28" y el
+  pie con la clasificación de riesgo y el 10% del Fondo de Turismo) y el
+  ejemplo del restaurante de "Qué pasa hoy". En la página no queda ninguna
+  cifra en pesos. Quedaron los tres puntos de "Qué proponemos" tal cual
+  (hablan de monto fijo y de escala provisoria, sin números). **No volver a
+  poner montos sin que Pity lo pida.** Los estilos `.escala` siguen en
+  `estilos.css` sin uso. Lo que dice la entrada de abajo sobre la escala y la
+  tabla quedó superado por esta.
 - **02/12/2026: página de adhesión `/tasa` ("Que la tasa sea una tasa"),
   PUBLICADA a las 12:40** (Pity: "desplegá y publicá"), después de desplegar
   el sistema. Comprobada en la web real: carga los rubros del sistema, con el
