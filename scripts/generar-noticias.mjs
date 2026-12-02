@@ -68,7 +68,7 @@ function pagina(n) {
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/logo.png">
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/estilos.css?v=20261126">
+  <link rel="stylesheet" href="../assets/css/estilos.css?v=20261202">
 </head>
 <body>
 <div data-cabecera></div>
@@ -92,7 +92,7 @@ function pagina(n) {
 </main>
 
 <div data-pie></div>
-<script src="../assets/js/sitio.js?v=20261126"></script>
+<script src="../assets/js/sitio.js?v=20261202"></script>
 </body>
 </html>
 `;
@@ -104,7 +104,7 @@ mkdirSync(carpeta, { recursive: true });
 for (const archivo of readdirSync(carpeta)) if (archivo.endsWith('.html') && !noticias.some((n) => `${n.id}.html` === archivo)) unlinkSync(join(carpeta, archivo));
 for (const n of noticias) writeFileSync(join(carpeta, `${n.id}.html`), pagina(n), 'utf8');
 // Mapa del sitio: páginas fijas públicas más una entrada por noticia (mapa y legal quedan fuera a propósito).
-const FIJAS = ['', 'institucional', 'capacitaciones', 'capacitaciones/equipos-que-funcionan', 'capacitaciones/webinar-pymes-familiares', 'empleo', 'financiacion', 'noticias', 'contacto'];
+const FIJAS = ['', 'institucional', 'capacitaciones', 'capacitaciones/equipos-que-funcionan', 'capacitaciones/webinar-pymes-familiares', 'empleo', 'financiacion', 'tasa', 'noticias', 'contacto'];
 const hoy = new Date().toISOString().slice(0, 10);
 const urls = [...FIJAS.map((p) => ({ loc: `${SITIO}/${p}`, lastmod: hoy })), ...noticias.map((n) => ({ loc: `${SITIO}/noticias/${n.id}`, lastmod: n.fecha }))];
 writeFileSync(join(RAIZ, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

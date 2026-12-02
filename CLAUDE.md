@@ -220,6 +220,26 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
+- **02/12/2026: página de adhesión `/tasa` ("Que la tasa sea una tasa"), EN
+  LOCAL, SIN PUBLICAR.** Pedido de Pity: juntar adhesiones de comerciantes a la
+  propuesta de reforma de la Tasa por Inspección de Seguridad e Higiene que la
+  Cámara presenta al Concejo Deliberante. `tasa.html` con los textos y la
+  escala que dio Pity, tal cual (las cifras son suyas: no están cotejadas con
+  la ordenanza); no figura en el menú, se llega por WhatsApp o QR. El
+  formulario se manda por `fetch` al sistema (`assets/js/adhesion.js` →
+  `/adhesiones/tasa/adherir`), que guarda una adhesión por persona y de donde
+  se baja la planilla; del sistema vienen también los rubros (más "Otro" con
+  texto libre) y el texto del tilde. **El contador está en la página pero
+  oculto**: aparece solo cuando el sistema lo manda (parámetro
+  `adhesion_tasa_contador_visible`, hoy 0; Pity: "dejalo oculto hasta que te
+  diga"). **El enlace a la nota presentada está previsto y oculto**
+  (`#nota-presentada`): subir el PDF a
+  `assets/archivos/nota-tasa-concejo-deliberante.pdf` y quitarle `hidden`. En
+  celular la tabla `.escala` pasa a una ficha por nivel de riesgo. Tarjeta
+  para WhatsApp `assets/img/og/tasa.png`; el QR está en
+  `gestion-ccvla\docs\adhesiones\`. **Publicar en este orden:** primero
+  desplegar el sistema (migración 026) y después pushear el sitio; al revés,
+  el formulario no tiene dónde caer. Las dos cosas, con OK de Pity.
 - **30/11/2026: el taller de Giovanon (26/11) pasa a "realizadas", PUBLICADO**
   (Pity: "ya la hicimos y sigue figurando en la página; ya la marqué como
   realizada en el sistema"). Criterio del 17/11: salió el globo del inicio

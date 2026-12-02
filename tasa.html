@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es" data-raiz="./" data-pagina="tasa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8e1b24">
+  <title>Que la tasa sea una tasa — Cámara de Comercio, Turismo, Industria y Producción de Villa La Angostura</title>
+  <meta name="description" content="Que se pague por la inspección, no por lo que se vende. La Cámara propone al Concejo Deliberante de Villa La Angostura un monto fijo mensual por local habilitado para la Tasa por Inspección de Seguridad e Higiene. Sumá tu adhesión.">
+  <link rel="canonical" href="https://camaravla.org.ar/tasa">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cámara de Comercio, Turismo, Industria y Producción de Villa La Angostura">
+  <meta property="og:title" content="Que la tasa sea una tasa">
+  <meta property="og:description" content="Que se pague por la inspección, no por lo que se vende. Sumá tu adhesión a la propuesta de la Cámara al Concejo Deliberante.">
+  <meta property="og:url" content="https://camaravla.org.ar/tasa">
+  <meta property="og:image" content="https://camaravla.org.ar/assets/img/og/tasa.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://gestion.camaravla.org.ar">
+  <link rel="stylesheet" href="assets/css/estilos.css?v=20261202">
+</head>
+<body>
+<div data-cabecera></div>
+
+<main>
+  <section class="seccion">
+    <div class="contenedor contenedor--angosto">
+      <span class="antetitulo">Propuesta al Concejo Deliberante</span>
+      <h1>Que la tasa sea una tasa</h1>
+      <p class="bajada">Que se pague por la inspección, no por lo que se vende.</p>
+      <p style="margin-top:22px"><a class="boton" href="#adhesion">Sumá tu adhesión ↓</a></p>
+      <p class="contador-adhesiones" id="contador-adhesiones" hidden>Ya son <strong data-contador></strong> adhesiones.</p>
+
+      <!-- Nota presentada al Concejo: está prevista y oculta. Cuando exista el PDF,
+           subirlo a assets/archivos/ con este nombre y quitar el atributo "hidden". -->
+      <div class="aviso" id="nota-presentada" style="margin-top:22px" hidden>
+        <p style="margin:0"><strong>La nota ya fue presentada al Concejo Deliberante.</strong> <a href="assets/archivos/nota-tasa-concejo-deliberante.pdf" download>Descargar la nota (PDF)</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--alt">
+    <div class="contenedor contenedor--angosto">
+      <h2>Qué pasa hoy</h2>
+      <p>La Tasa por Inspección de Seguridad e Higiene debería retribuir un servicio: la inspección de tu local. Pero se calcula sobre lo que facturás. Dos locales iguales, con la misma inspección, pagan montos distintos según sus ventas. Un restaurante que factura $40 millones por mes paga $200.000 de tasa, más $20.000 de Fondo de Turismo.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor contenedor--angosto">
+      <h2>Qué proponemos</h2>
+      <ol class="propuesta">
+        <li>Un monto fijo mensual por local habilitado, sin declarar ingresos.</li>
+        <li>Según la superficie del local y el riesgo de la actividad.</li>
+        <li>Con valores fijados por el Concejo según el costo real del servicio, y una escala provisoria desde el 1° de enero de 2027.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion seccion--alt">
+    <div class="contenedor contenedor--angosto">
+      <h2>Cuánto pagaría tu local por mes</h2>
+      <p class="suave">Escala provisoria, con el punto a $28.</p>
+      <table class="escala">
+        <thead>
+          <tr><th scope="col">Riesgo</th><th scope="col">Hasta 50 m²</th><th scope="col">50 a 150 m²</th><th scope="col">150 a 400 m²</th><th scope="col">400 a 1.000 m²</th><th scope="col">Más de 1.000 m²</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Bajo</th><td data-superficie="Hasta 50 m²">$8.400</td><td data-superficie="50 a 150 m²">$9.800</td><td data-superficie="150 a 400 m²">$11.200</td><td data-superficie="400 a 1.000 m²">$16.800</td><td data-superficie="Más de 1.000 m²">$25.200</td></tr>
+          <tr><th scope="row">Medio</th><td data-superficie="Hasta 50 m²">$8.400</td><td data-superficie="50 a 150 m²">$11.200</td><td data-superficie="150 a 400 m²">$16.800</td><td data-superficie="400 a 1.000 m²">$25.200</td><td data-superficie="Más de 1.000 m²">$37.800</td></tr>
+          <tr><th scope="row">Alto</th><td data-superficie="Hasta 50 m²">$9.800</td><td data-superficie="50 a 150 m²">$15.400</td><td data-superficie="150 a 400 m²">$23.800</td><td data-superficie="400 a 1.000 m²">$36.400</td><td data-superficie="Más de 1.000 m²">$53.900</td></tr>
+        </tbody>
+      </table>
+      <p class="chico suave" style="margin-top:14px"><strong>Alto:</strong> gastronomía, elaboración de alimentos y alojamiento turístico. <strong>Medio:</strong> venta de alimentos envasados y servicios con permanencia de público. <strong>Bajo:</strong> las demás actividades. A cada monto se le suma el 10% del Fondo de Turismo. Es una escala provisoria: la definitiva la fija el Concejo.</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="adhesion">
+    <div class="contenedor contenedor--angosto">
+      <h2>Sumá tu adhesión</h2>
+
+      <div class="tarjeta" id="adhesion-formulario">
+        <form class="formulario" id="form-adhesion" data-campania="tasa" novalidate>
+          <label>Nombre y apellido <input type="text" name="nombre" required maxlength="120" autocomplete="name"></label>
+          <label>DNI o CUIT <input type="text" name="documento" required maxlength="13" inputmode="numeric" autocomplete="off" placeholder="Solo números"></label>
+          <label>Nombre del comercio <input type="text" name="comercio" required maxlength="160" autocomplete="organization"></label>
+          <label>Rubro
+            <select name="rubro" required>
+              <option value="">Elegí el rubro</option>
+              <option value="otro">Otro</option>
+            </select>
+          </label>
+          <label id="campo-rubro-otro" hidden>¿Cuál es el rubro? <input type="text" name="rubro_otro" maxlength="120"></label>
+          <label>Domicilio del local <input type="text" name="domicilio" required maxlength="200" autocomplete="street-address"></label>
+          <fieldset class="opciones">
+            <legend>Condición fiscal</legend>
+            <label class="casilla"><input type="radio" name="condicion_fiscal" value="responsable_inscripto" required> Responsable inscripto</label>
+            <label class="casilla"><input type="radio" name="condicion_fiscal" value="monotributista"> Monotributista</label>
+          </fieldset>
+          <label>Teléfono o correo de contacto <input type="text" name="contacto" required maxlength="160" autocomplete="off"></label>
+
+          <p class="formulario__separador">Si querés, sumá estos datos. No son obligatorios.</p>
+          <label>Superficie aproximada del local en m² <input type="text" name="superficie_m2" maxlength="7" inputmode="numeric" placeholder="Por ejemplo: 80"></label>
+          <label>¿Cuándo fue la última inspección municipal que recibió tu local?
+            <select name="ultima_inspeccion">
+              <option value="">Prefiero no responder</option>
+              <option value="este_anio">Este año</option>
+              <option value="anio_pasado">El año pasado</option>
+              <option value="mas_de_dos">Hace más de dos años</option>
+              <option value="ninguna">No recuerdo ninguna</option>
+            </select>
+          </label>
+          <label>Comentarios <textarea name="comentarios" rows="3" maxlength="2000"></textarea></label>
+
+          <label class="casilla casilla--arriba"><input type="checkbox" name="acepto" value="1" required> <span id="texto-consentimiento">Acepto que mis datos se utilicen para acompañar la presentación de la Cámara ante el Concejo Deliberante de Villa La Angostura.</span></label>
+          <label class="trampa" aria-hidden="true">Sitio web <input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label>
+          <p class="chico suave" style="margin:0">Tus datos no se publican. <a href="https://gestion.camaravla.org.ar/legales/privacidad" rel="noopener">Política de privacidad</a>.</p>
+          <p style="margin:0"><button type="submit" class="boton">Sumar mi adhesión</button></p>
+          <div class="mensaje" id="mensaje-adhesion" role="alert" hidden></div>
+        </form>
+      </div>
+
+      <div class="tarjeta" id="adhesion-gracias" tabindex="-1" hidden>
+        <h3>Gracias. Tu adhesión quedó registrada.</h3>
+        <p>Compartí esta página con otros comerciantes.</p>
+        <p style="margin:0"><a class="boton" id="compartir-whatsapp" href="https://wa.me/?text=Que%20la%20tasa%20sea%20una%20tasa%3A%20que%20se%20pague%20por%20la%20inspecci%C3%B3n%2C%20no%20por%20lo%20que%20se%20vende.%20Sum%C3%A1%20tu%20adhesi%C3%B3n%20a%20la%20propuesta%20de%20la%20C%C3%A1mara%20de%20Comercio%20de%20Villa%20La%20Angostura%3A%20https%3A%2F%2Fcamaravla.org.ar%2Ftasa" target="_blank" rel="noopener">Compartir por WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-pie></div>
+<script src="assets/js/sitio.js?v=20261202"></script>
+<script src="assets/js/adhesion.js?v=1"></script>
+</body>
+</html>
