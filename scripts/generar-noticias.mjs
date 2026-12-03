@@ -84,7 +84,10 @@ function pagina(n) {
       ${n.bloques ? `<div class="nota">
         ${bloquesHTML(n.bloques)}
         ${fuentes.length ? `<ul>${fuentes.map((f) => `<li><a href="${escapar(f.url)}" rel="noopener" target="_blank">${escapar(f.nombre)}</a></li>`).join('')}</ul>` : ''}
-      </div>` : n.cuerpo ? `<p>${escapar(n.cuerpo)}</p>` : ''}
+      </div>` : n.cuerpo ? `<p>${escapar(n.cuerpo)}</p>` : ''}${Array.isArray(n.fotos) && n.fotos.length ? `
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:22px 0 6px">
+        ${n.fotos.map((f) => `<img src="../${escapar(f)}" alt="" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--linea)">`).join('\n        ')}
+      </div>` : ''}
       ${n.bloques ? '' : fuentes.length ? `<p class="chico suave">${fuentes.length > 1 ? 'Fuentes' : 'Fuente'}: ${fuentes.map((f) => `<a href="${escapar(f.url)}" rel="noopener" target="_blank">${escapar(f.nombre)}</a>`).join(' · ')}</p>` : ''}
       <p class="chico suave" style="margin-top:28px">Compartí esta nota: <span class="mono">${url}</span></p>
     </div>

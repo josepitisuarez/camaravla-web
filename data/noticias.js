@@ -15,12 +15,28 @@
    muestra el resumen y un enlace a la nota completa. Sin `imagen`, la vista previa
    usa assets/img/og/noticia-<id>.png (tarjeta de texto, scripts/og).
 
+   Más fotos (03/12/2026): `fotos: ["ruta", ...]` las muestra debajo del texto, solo
+   en la página propia de la noticia. `imagen` sigue siendo la principal (1200×630).
+
    29/10/2026 (Pity): se retiraron las ocho notas de prensa con fotos genéricas
    (quedaron en docs/noticias-prensa-2026-retiradas.js por si vuelven) y el
    sitio publica, por ahora, solo las novedades propias de la Cámara.
    Después de tocar este archivo: node scripts/generar-noticias.mjs */
 
 window.NOTICIAS = [
+  {
+    id: "2026-12-segundo-encuentro-comerciantes",
+    fecha: "2026-12-03",
+    etiqueta: "Encuentros",
+    titulo: "Segundo encuentro de comerciantes: objetivos para 2027 y plan de acción",
+    resumen: "La Cámara volvió a reunirse con comerciantes y prestadores. En este segundo encuentro se fijaron los objetivos para 2027 y se trabajó el plan de acción en cada una de las líneas de gestión de la Cámara.",
+    cuerpo: "El primer encuentro, en octubre, había sido de charla y diagnóstico. Esta vez el trabajo fue sobre lo que viene: qué nos proponemos lograr en 2027 y con qué acciones, línea por línea. Gracias a quienes participaron. Si te interesa sumarte a los próximos encuentros, escribinos a secretariaccvla@gmail.com o por nuestras redes.",
+    imagen: "assets/img/noticias/2026-12-segundo-encuentro-comerciantes.jpg",
+    fotos: [
+      "assets/img/noticias/2026-12-segundo-encuentro-comerciantes-2.jpg",
+      "assets/img/noticias/2026-12-segundo-encuentro-comerciantes-3.jpg"
+    ]
+  },
   {
     id: "2026-11-fondo-asistencia-laboral",
     fecha: "2026-11-17",
