@@ -30,7 +30,7 @@ window.NOTICIAS = [
     etiqueta: "Encuentros",
     titulo: "Segundo encuentro de comerciantes: objetivos para 2027 y plan de acción",
     resumen: "La Cámara volvió a reunirse con comerciantes y prestadores. En este segundo encuentro se fijaron los objetivos para 2027 y se trabajó el plan de acción en cada una de las líneas de gestión de la Cámara.",
-    cuerpo: "El primer encuentro, en octubre, había sido de charla y diagnóstico. Esta vez el trabajo fue sobre lo que viene: qué nos proponemos lograr en 2027 y con qué acciones, línea por línea. Gracias a quienes participaron. Si te interesa sumarte a los próximos encuentros, escribinos a secretariaccvla@gmail.com o por nuestras redes.",
+    cuerpo: "El primer encuentro, en octubre, había sido de charla y diagnóstico. Esta vez, el miércoles 2 de diciembre, el trabajo fue sobre lo que viene: qué nos proponemos lograr en 2027 y con qué acciones, línea por línea. Gracias a quienes participaron. Si te interesa sumarte a los próximos encuentros, escribinos a secretariaccvla@gmail.com o por nuestras redes.",
     imagen: "assets/img/noticias/2026-12-segundo-encuentro-comerciantes.jpg",
     fotos: [
       "assets/img/noticias/2026-12-segundo-encuentro-comerciantes-2.jpg",

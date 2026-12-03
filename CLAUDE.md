@@ -220,14 +220,16 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   caído. Si sigue registrado a nombre de la Cámara, redirigirlo acá.
 
 ## Estado actual / pendientes
-- **03/12/2026: noticia del segundo encuentro de comerciantes, armada y SIN
-  PUBLICAR** (commit local). Pity mandó tres fotos y dos frases: "se fijaron
+- **03/12/2026: noticia del segundo encuentro de comerciantes, PUBLICADA**
+  (Pity: "la reunión fue el 2 de diciembre. lo demás está todo bien,
+  publicá"). Mandó tres fotos y dos frases: "se fijaron
   los objetivos para 2027 y se trabajó el plan de acción en cada una de las
   líneas de gestión de la Cámara". Id `2026-12-segundo-encuentro-comerciantes`,
-  fecha de la nota 03/12 (la de publicación; el día del encuentro: `____`).
+  fecha de la nota 03/12 (la de publicación); el texto dice que el encuentro
+  fue el miércoles 2 de diciembre.
   Las fotos se recortaron para dejar afuera un cuaderno con apuntes legibles;
   en la segunda se lee la diapositiva "El camino en el Concejo Deliberante"
-  (a confirmar por Pity si se publica). Para esto las noticias admiten
+  (Pity la vio y la aprobó). Para esto las noticias admiten
   `fotos: [...]`, que `generar-noticias.mjs` muestra debajo del texto en la
   página propia de la nota. La tarjeta de la portada dice "TISH: QUE LA TASA
   SEA UNA TASA" desde el 02/12 (commit 396d73b).
