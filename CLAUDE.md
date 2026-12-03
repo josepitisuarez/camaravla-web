@@ -229,7 +229,11 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   fue el miércoles 2 de diciembre.
   Las fotos se recortaron para dejar afuera un cuaderno con apuntes legibles;
   en la segunda se lee la diapositiva "El camino en el Concejo Deliberante"
-  (Pity la vio y la aprobó). Para esto las noticias admiten
+  (Pity la vio y la aprobó). **Mismo día: las tres fotos pasaron a ser un
+  solo collage** (Pity: "armá un collage con todas, así quedan mejor"),
+  `…-collage.jpg` de 1200×630, una grande y dos apiladas; es la imagen
+  principal y la de la vista previa, y las tres fotos sueltas se borraron.
+  Para esto las noticias admiten
   `fotos: [...]`, que `generar-noticias.mjs` muestra debajo del texto en la
   página propia de la nota. La tarjeta de la portada dice "TISH: QUE LA TASA
   SEA UNA TASA" desde el 02/12 (commit 396d73b).
