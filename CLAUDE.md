@@ -190,6 +190,16 @@ Worker con Static Assets, que es el camino actual de Cloudflare.
   se ven en Gestión CCVLA → Socios → Capacitaciones. La clave de la
   capacitación está en `data-capacitacion` del formulario. Para la próxima
   capacitación: alta en el panel y una página o bloque nuevo acá con su clave.
+- **Capacitación de residuos (GIRSU, 11/12/2026):** `capacitaciones/separacion-en-origen.html`,
+  clave `separacion-en-origen-2026-12`, viernes 18/12/2026 14 hs en la sede; la
+  organiza la Dirección de Residuos de la Municipalidad, la Cámara pone la sede y
+  el formulario. **El flyer de la Municipalidad dice "púbico en general"**: por eso
+  el sitio usa solo el recorte de la ilustración
+  (`assets/img/capacitaciones/separacion-en-origen.jpg`) y no el flyer entero.
+  Cupo y costo: `____` (la página no los muestra). Cuando pase, moverla a
+  "realizadas" como las anteriores.
+- **Las noticias admiten `enlace: { texto, url }`** (11/12/2026): botón al final
+  de la nota y enlace en el listado; la url es relativa a la raíz o completa.
 - **El mapa de socios no se muestra todavía** (Pity, 29/10/2026): `mapa.html`
   sigue servida pero sin enlace en el menú ni en la portada. Para mostrarlo,
   reponer `["mapa", "Mapa", "mapa.html"]` en `enlaces` de `sitio.js`.

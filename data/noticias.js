@@ -21,9 +21,22 @@
    29/10/2026 (Pity): se retiraron las ocho notas de prensa con fotos genéricas
    (quedaron en docs/noticias-prensa-2026-retiradas.js por si vuelven) y el
    sitio publica, por ahora, solo las novedades propias de la Cámara.
+   Enlace (11/12/2026): `enlace: { texto, url }` muestra un botón al final de la
+   nota (y un enlace en el listado). La url es relativa a la raíz del sitio
+   ("capacitaciones/…") o completa ("https://…").
    Después de tocar este archivo: node scripts/generar-noticias.mjs */
 
 window.NOTICIAS = [
+  {
+    id: "2026-12-capacitacion-separacion-residuos",
+    fecha: "2026-12-11",
+    etiqueta: "Capacitaciones",
+    titulo: "Capacitación sobre separación en origen de residuos, el viernes 18 de diciembre en la Cámara",
+    resumen: "La Dirección de Residuos (GIRSU) de la Municipalidad de Villa La Angostura invita a un encuentro para comerciantes, gastronómicos, emprendedores y público en general, sobre cómo gestionar y separar correctamente los residuos en nuestra localidad.",
+    cuerpo: "Será el viernes 18 de diciembre a las 14:00 hs en la sede de la Cámara (Cerro Inacayal 586) y dura entre 30 y 40 minutos. «El mejor residuo es el que no se genera». Organiza la Dirección de Residuos (GIRSU) de la Secretaría de Servicios Públicos de la Municipalidad de Villa La Angostura.",
+    imagen: "assets/img/capacitaciones/separacion-en-origen.jpg",
+    enlace: { texto: "Inscribirme", url: "capacitaciones/separacion-en-origen" }
+  },
   {
     id: "2026-12-segundo-encuentro-comerciantes",
     fecha: "2026-12-03",

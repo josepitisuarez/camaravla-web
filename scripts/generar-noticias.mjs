@@ -43,6 +43,14 @@ function imagenDe(n) {
   return existsSync(join(RAIZ, tarjeta)) ? tarjeta : IMAGEN_POR_DEFECTO;
 }
 
+// Enlace opcional de la noticia: { texto, url }, con url relativa a la raíz del sitio o completa.
+function enlaceHTML(n) {
+  if (!n.enlace || !n.enlace.url) return '';
+  const url = /^https?:\/\//.test(n.enlace.url) ? n.enlace.url : `../${n.enlace.url}`;
+  return `
+      <p style="margin:22px 0 0"><a class="boton" href="${escapar(url)}">${escapar(n.enlace.texto || 'Ver más')} →</a></p>`;
+}
+
 function pagina(n) {
   const imagen = imagenDe(n);
   const fuentes = Array.isArray(n.fuentes) ? n.fuentes : n.fuente ? [n.fuente] : [];
@@ -68,7 +76,7 @@ function pagina(n) {
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/logo.png">
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/estilos.css?v=20261202b">
+  <link rel="stylesheet" href="../assets/css/estilos.css?v=20261211">
 </head>
 <body>
 <div data-cabecera></div>
@@ -84,7 +92,7 @@ function pagina(n) {
       ${n.bloques ? `<div class="nota">
         ${bloquesHTML(n.bloques)}
         ${fuentes.length ? `<ul>${fuentes.map((f) => `<li><a href="${escapar(f.url)}" rel="noopener" target="_blank">${escapar(f.nombre)}</a></li>`).join('')}</ul>` : ''}
-      </div>` : n.cuerpo ? `<p>${escapar(n.cuerpo)}</p>` : ''}${Array.isArray(n.fotos) && n.fotos.length ? `
+      </div>` : n.cuerpo ? `<p>${escapar(n.cuerpo)}</p>` : ''}${enlaceHTML(n)}${Array.isArray(n.fotos) && n.fotos.length ? `
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:22px 0 6px">
         ${n.fotos.map((f) => `<img src="../${escapar(f)}" alt="" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--linea)">`).join('\n        ')}
       </div>` : ''}
@@ -95,7 +103,7 @@ function pagina(n) {
 </main>
 
 <div data-pie></div>
-<script src="../assets/js/sitio.js?v=20261202b"></script>
+<script src="../assets/js/sitio.js?v=20261211"></script>
 </body>
 </html>
 `;
@@ -107,7 +115,7 @@ mkdirSync(carpeta, { recursive: true });
 for (const archivo of readdirSync(carpeta)) if (archivo.endsWith('.html') && !noticias.some((n) => `${n.id}.html` === archivo)) unlinkSync(join(carpeta, archivo));
 for (const n of noticias) writeFileSync(join(carpeta, `${n.id}.html`), pagina(n), 'utf8');
 // Mapa del sitio: páginas fijas públicas más una entrada por noticia (mapa y legal quedan fuera a propósito).
-const FIJAS = ['', 'institucional', 'capacitaciones', 'capacitaciones/equipos-que-funcionan', 'capacitaciones/webinar-pymes-familiares', 'empleo', 'financiacion', 'tasa', 'noticias', 'contacto'];
+const FIJAS = ['', 'institucional', 'capacitaciones', 'capacitaciones/separacion-en-origen', 'capacitaciones/equipos-que-funcionan', 'capacitaciones/webinar-pymes-familiares', 'empleo', 'financiacion', 'tasa', 'noticias', 'contacto'];
 const hoy = new Date().toISOString().slice(0, 10);
 const urls = [...FIJAS.map((p) => ({ loc: `${SITIO}/${p}`, lastmod: hoy })), ...noticias.map((n) => ({ loc: `${SITIO}/noticias/${n.id}`, lastmod: n.fecha }))];
 writeFileSync(join(RAIZ, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

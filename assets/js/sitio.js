@@ -179,6 +179,7 @@
           <h3><a href="${raiz}noticias/${escapar(n.id)}" style="color:inherit;text-decoration:none">${escapar(n.titulo)}</a></h3>
           <p>${escapar(n.resumen)}</p>
           ${n.cuerpo ? `<p>${escapar(n.cuerpo)}</p>` : ""}
+          ${n.enlace && n.enlace.url ? `<p><a href="${escapar(/^https?:\/\//.test(n.enlace.url) ? n.enlace.url : raiz + n.enlace.url)}"><strong>${escapar(n.enlace.texto || "Ver más")} →</strong></a></p>` : ""}
           ${n.bloques ? `<p><a href="${raiz}noticias/${escapar(n.id)}"><strong>Leer la nota completa →</strong></a></p>` : fuentesHTML(n)}
         </div>
       </article>`).join("");
